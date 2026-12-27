@@ -30,6 +30,17 @@ python3 obsidian_audit.py . --html dossier.html --sbom sbom.cdx.json
 python3 -m unittest -v
 ```
 
+## Version History
+
+| Version | Date | Highlights & Feature Additions |
+| :--- | :--- | :--- |
+| **`v2.5.0`** | `2026-04` | Added CycloneDX 1.5 SBOM component-hash enrichment, expanded CWE-502/94 taint sinks, and refreshed Matrix HTML security dossier. |
+| **`v2.1.0`** | `2025-03` | Implemented Shannon entropy API-key/secret scanner with allowlist suppression and line-level remediation snippets. |
+| **`v1.6.0`** | `2023-12` | Added CycloneDX 1.5 SBOM export (`--sbom`) and self-contained dark Matrix HTML executive dossier (`--html`). |
+| **`v1.0.0`** | `2022-07` | First stable release: intra-procedural Python AST taint-flow analyzer covering CWE-78, CWE-89, CWE-94, CWE-327, and CWE-502. |
+| **`v0.5.0`** | `2021-05` | Added call-graph variable assignment tracking for unsanitized SQL/subprocess sinks. |
+| **`v0.1.0`** | `2020-06` | Initial Python `ast` static security linter checking unsafe `eval`/`exec`/`pickle` calls. |
+
 ## License
 
 MIT
